@@ -1,5 +1,5 @@
 FROM hengyunabc/arthas:4.0.5-no-jdk AS arthas
-FROM yishuida/eclipse-temurin:17.0.21-jdk-jammy
+FROM eclipse-temurin:17.0.21.1_2-jdk-jammy
 
 # update 001
 ENV TZ="Asia/Shanghai" \
